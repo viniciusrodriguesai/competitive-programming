@@ -10,6 +10,7 @@ int main(){
     for(int i = 0;i<quantidade;i++){
         cin >> comando >> bilhete;
         if(comando == 1){
+            cin >> bilhete;
             fila.push(bilhete);
         }else{
             cout << fila.front() << '\n';
