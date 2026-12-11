@@ -1,0 +1,12 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int x, ans = 0;
+    cin >> x;
+    while (x) {
+        ans += x % 2;
+        x /= 2;
+    }
+    cout << ans << '\n';
+}
