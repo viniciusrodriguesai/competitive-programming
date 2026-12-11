@@ -8,7 +8,7 @@ int main(){
     queue<int> fila;
     count << quantidade;
     for(int = 0;i<quantidade;i++){
-        cout <comando;
+        cout << comando;
         if(comando == 1){
             fila.push(comando);
         }else{
