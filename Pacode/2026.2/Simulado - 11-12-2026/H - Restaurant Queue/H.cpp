@@ -4,21 +4,19 @@
 using namespace std;
 
 int main(){
-    int quantidade,comando;
+    int quantidade,comando, bilhete;
     queue<int> fila;
     cin >> quantidade;
     for(int i = 0;i<quantidade;i++){
-        cin >> comando;
+        cin >> comando >> bilhete;
         if(comando == 1){
-            int x;
-            cin >> x;
-            fila.push(x);
+            fila.push(bilhete);
         }else{
-            cout << fila.front() << "\n";
+            cout << fila.front() << '\n';
             fila.pop();
         }
     }
-    
 
     return 0;
 }
+
