@@ -6,13 +6,15 @@ using namespace std;
 int main(){
     int quantidade,comando;
     queue<int> fila;
-    count << quantidade;
-    for(int = 0;i<quantidade;i++){
-        cout << comando;
+    cin >> quantidade;
+    for(int i = 0;i<quantidade;i++){
+        cin >> comando;
         if(comando == 1){
-            fila.push(comando);
+            int x;
+            cin >> x;
+            fila.push(x);
         }else{
-            fila.front();
+            cout << fila.front() << "\n";
             fila.pop();
         }
     }
